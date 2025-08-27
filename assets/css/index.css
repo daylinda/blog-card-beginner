@@ -1,0 +1,79 @@
+html,
+body {
+    background-color: hsl(47, 88%, 63%);
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    align-content: center;
+    justify-content: center;
+
+}
+
+section {
+    flex-direction: row;
+    align-items: center;
+    align-content: center;
+    justify-content: center;
+    height: 100vh;
+   
+}
+
+p {
+    font-size: 16px;
+    color: hsl(0, 0%, 42%);
+}
+
+#card {
+    background-color: white;
+    width: min-content;
+    height: auto;
+    justify-content: center;
+    justify-self: center;
+    align-items: center;
+    vertical-align: middle;
+    border-radius: 5%;
+    align-self: center;
+    margin: 25px;
+    padding: 25px;
+   
+    box-shadow: ;
+
+}
+
+button {
+    background-color: hsl(47, 88%, 63%);
+    font-weight: bold;
+    font-size: 10px;
+    color: hsl(0, 0%, 7%);
+    border-radius: 5px;
+    box-decoration-break: unset;
+    text-decoration: none;
+    box-shadow: none;
+    padding: 5px;
+
+
+}
+
+
+#hero {
+    align-self: center;
+    border-radius: 5%;
+    margin-bottom: 15px;
+}
+
+#author {
+    align-items: center;
+    justify-content: start;
+    margin: 5px;
+    flex-direction: inherit;
+    display: flex;
+}
+
+#author img {
+    width: 50px;
+    margin-right: 15px;
+}
+
+h1:hover {
+    color: hsl(47, 88%, 63%);
+}
